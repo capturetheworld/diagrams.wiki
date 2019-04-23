@@ -8,4 +8,4 @@ Comments:
 
 Total hours this week: 5 hours
 
-Total hours on project:8 hours
+Total hours on project: 10 hours
