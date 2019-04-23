@@ -1,11 +1,11 @@
-Date time1-time2: What you worked on
+4/16 3-5: Understanding scope of project and required methodology
 
-Date time3-time4: What you worked on
+4/17 10-1: Learning more javascript 
 
 ...
 
 Comments: 
 
-Total hours this week:
+Total hours this week: 5
 
-Total hours on project:
+Total hours on project:5
