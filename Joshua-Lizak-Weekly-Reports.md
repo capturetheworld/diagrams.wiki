@@ -25,3 +25,4 @@ Total hours this week: 5 hours
 Total hours on project: 10 hours
 
 # Week 3
+4/24 2-3: Reorganizing GitHub wiki page.
