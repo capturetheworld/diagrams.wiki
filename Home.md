@@ -1,3 +1,9 @@
+# Team Members
+* Cole McKinnon - Framework
+* Joshua Lizak - Framework
+* Ian Soohoo - UML Graph Design
+* Ahsa Yakir - UML Graph Design
+
 # Live Project Link
 http://capturetheworld.github.io/cs151project
 
