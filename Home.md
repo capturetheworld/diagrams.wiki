@@ -17,8 +17,9 @@ http://capturetheworld.github.io/cs151project
 ### Each task has an owner. Mark ownership changes and task completions.
 ***
 * Extend Canvas size - Joshua [In Progress]
-* Start working on toolbar
-* Implement icons on toolbar
-* Connect functionality to icons on toolbar
-* Update the canvas to accept multiple Node Types
+* Start working on toolbar - Ian [In Progress]
+* Implement icons on toolbar - Ahsa [In Progress]
+* Connect functionality to icons on toolbar - Ian [In Progress]
+* Update the canvas to accept multiple Node Types - Cole [In Progress]
 * Publish webpage using GitHub - Joshua [Complete]
+***
