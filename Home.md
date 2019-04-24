@@ -1,5 +1,3 @@
-Welcome to the cs151project wiki!
-
 # Live Project Link
 http://capturetheworld.github.io/cs151project
 
