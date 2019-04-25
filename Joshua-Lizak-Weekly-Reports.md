@@ -26,3 +26,4 @@ Total hours on project: 10 hours
 
 # Week 3
 4/24 2-3: Reorganizing GitHub wiki page.
+4/24 9pm-12:30am: Adding toolbar space. Dynamically resizing canvas space. Work on dynamic html tables.
