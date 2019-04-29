@@ -26,6 +26,10 @@ Total hours on project: 10 hours
 
 # Week 3
 4/24 2-3: Reorganizing GitHub wiki page.
+
 4/24 9pm-12:30am: Adding toolbar space. Dynamically resizing canvas space. Work on dynamic html tables.
+
 4/27 11pm-4am: Added HTML table nodes created within JS.
-4/28 12pm-7pm: Added button capability to toolbar. Adjusted HTML table visuals.
+
+4/28 12pm-7pm: Added button capability to toolbar. Adjusted HTML table visuals. Added right click popups.
+
