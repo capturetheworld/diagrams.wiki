@@ -7,6 +7,9 @@
 # Current Task List
 ### Each task has an owner. Mark ownership changes and task completions.
 ***
+* Property Sheet Framework - 
+* Curved Lines Framework - 
+* Adding name value pairs to nodes - 
 * Extend Canvas size - Joshua [Complete]
 * Start working on toolbar - Ian [In Progress]
 * Implement icons on toolbar - Ahsa [In Progress]
