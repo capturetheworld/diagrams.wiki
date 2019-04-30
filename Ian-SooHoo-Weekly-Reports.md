@@ -10,6 +10,15 @@ Total hours on project: 1
 ... 
 Comments: 
 Total hours this week: 1 
-Total hours on project: 1
+Total hours on project: 2
 
 # Week 3
+4/25 9-10:PM Read up on HTML tables, JSON
+4/27-28 11PM-3AM: Worked on creating the grid (first as an image, uploaded to Github) then as a rudimentary background, observed other "live" versions of the project
+4/29: 11-11:30PM: Again, worked on background grid, ultimately switching to adding more nodes
+
+... 
+Comments: 
+Total hours this week: 5.5 
+Total hours on project: 7.5
+
