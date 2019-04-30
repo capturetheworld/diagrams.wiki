@@ -7,7 +7,7 @@
 # Current Task List
 ### Each task has an owner. Mark ownership changes and task completions.
 ***
-* Extend Canvas size - Joshua [In Progress]
+* Extend Canvas size - Joshua [Complete]
 * Start working on toolbar - Ian [In Progress]
 * Implement icons on toolbar - Ahsa [In Progress]
 * Connect functionality to icons on toolbar - Ian [In Progress]
