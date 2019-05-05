@@ -30,5 +30,5 @@ Total hours on project: 9
 5/4 12pm - 4: Canvas & container sizing, miscellaneous fixes  
   
 Comments:  
-Total hours this week: 17
+Total hours this week: 17  
 Total hours on project: 26  
