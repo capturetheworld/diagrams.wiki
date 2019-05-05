@@ -23,12 +23,12 @@ Total hours this week: 4.5
 Total hours on project: 9  
 
 # Week 4
-4/30 7 - 11:00 Property sheet:getting getter/setter from nodes
-5/1 8 - 12: Finishing property sheet model
-5/2 10 - 11:30am Implement property sheet into project
-5/3 3 - 6:30 Fixed display properties and alignment
+4/30 7 - 11:00 Property sheet:getting getter/setter from nodes  
+5/1 8 - 12: Finishing property sheet model  
+5/2 10 - 11:30am Implement property sheet into project  
+5/3 3 - 6:30 Fixed display properties and alignment  
 5/4 12pm - 4: Canvas & container sizing, miscellaneous fixes  
-
+  
 Comments:  
 Total hours this week: 17
 Total hours on project: 26  
