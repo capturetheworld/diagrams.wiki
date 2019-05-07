@@ -7,19 +7,23 @@
 # Current Task List
 ### Each task has an owner. Mark ownership changes and task completions.
 ***
-* Property Sheet Framework - 
-* Curved Lines Framework - 
-* Adding name value pairs to nodes - 
+* Property Sheet Framework - Cole [Complete]
+* Curved Lines Framework - Ahsa [Complete]
+* Adding name value pairs to nodes - Ahsa and Cole [Complete
 * Extend Canvas size - Joshua [Complete]
-* Start working on toolbar - Ian [In Progress]
+* Start working on toolbar - Ian and Ahsa [Complete]
 * Implement icons on toolbar - Ahsa [In Progress]
-* Connect functionality to icons on toolbar - Ian [In Progress]
+* Connect functionality to icons on toolbar - Ahsa and Joshua [Complete]
 * Update the canvas to accept multiple Node Types - Cole [In Progress]
+* Create an image background grid - Ian [Abandoned]
+* Tie in the domain - Ian [Complete]
+* Create a grid using CSS - Ian [Complete]
 * Publish webpage using GitHub - Joshua [Complete]
+* Add JSDoc - Ian [Complete]
 ***
 
 # Live Project Link
-http://capturetheworld.github.io/cs151project
+iansoohoo.me/cs151project
 
 # Weekly Reports
 * [Joshua's Reports](https://github.com/capturetheworld/cs151project/wiki/Joshua-Lizak-Weekly-Reports)
