@@ -16,19 +16,18 @@ Comments:
 <br>4/25 9-10:PM Read up on HTML tables, JSON
 <br>4/27-28 11PM-3AM: Worked on creating the grid (first as an image, uploaded to Github) then as a rudimentary <br>background, observed other "live" versions of the project
 <br>4/29: 11-11:30PM: Again, worked on background grid, ultimately switching to adding more nodes
-<b>
-... 
-<br><br>Comments: 
+<br>... 
+<br>Comments: 
 <br>Total hours this week: 5.5 
 <br>Total hours on project: 7.5
 
 # Week 4
-5/3 3PM - 6:30PM - met with group members, worked on adding nodes, made a lot of fixes, adjustments to the canvas, added a canvas border, helped each other on the project, begin separation of nodes into separate files
-5/5-28 12PM-6AM: Split all of the nodes out, fixed the grabbers, bug testing, adjusted canvas size, added a grid background in CSS, started jsdoc
-4/6: 3:30-4:30PM: Added a notes node, and jsdoc
-... 
-Comments: 
-Total hours this week: 10.5
-Total hours on project: 17
+<br>5/3 3PM - 6:30PM - met with group members, worked on adding nodes, made a lot of fixes, adjustments to the canvas, added a canvas border, helped each other on the project, begin separation of nodes into separate files
+<br>5/5-28 12PM-6AM: Split all of the nodes out, fixed the grabbers, bug testing, adjusted canvas size, added a grid background in CSS, started jsdoc
+<br>4/6: 3:30-4:30PM: Added a notes node, and jsdoc
+<br>... 
+<br>Comments: 
+<br>Total hours this week: 10.5
+<br>Total hours on project: 17
 
 
