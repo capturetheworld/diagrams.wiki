@@ -9,12 +9,12 @@
 ***
 * Property Sheet Framework - Cole [Complete]
 * Curved Lines Framework - Ahsa [Complete]
-* Adding name value pairs to nodes - Ahsa and Cole [Complete
+* Adding name value pairs to nodes - Ahsa and Cole [Complete]
 * Extend Canvas size - Joshua [Complete]
 * Start working on toolbar - Ian and Ahsa [Complete]
-* Implement icons on toolbar - Ahsa [In Progress]
+* Implement icons on toolbar - Ahsa [Complete]
 * Connect functionality to icons on toolbar - Ahsa and Joshua [Complete]
-* Update the canvas to accept multiple Node Types - Cole [In Progress]
+* Update the canvas to accept multiple Node Types - Cole [Complete]
 * Create an image background grid - Ian [Abandoned]
 * Tie in the domain - Ian [Complete]
 * Create a grid using CSS - Ian [Complete]
