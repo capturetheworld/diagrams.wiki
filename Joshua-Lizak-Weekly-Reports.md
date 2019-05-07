@@ -3,10 +3,6 @@
 
 4/17 10-1: Learning more javascript 
 
-...
-
-Comments: 
-
 Total hours this week: 5
 
 Total hours on project:5
@@ -16,13 +12,9 @@ Total hours on project:5
 
 4/21 3-5: Adding the basic index to view the webpage within GitHub pages.
 
-...
+Total hours this week: 5
 
-Comments:
-
-Total hours this week: 5 hours
-
-Total hours on project: 10 hours
+Total hours on project:10
 
 # Week 3
 4/24 2-3: Reorganizing GitHub wiki page.
@@ -33,3 +25,22 @@ Total hours on project: 10 hours
 
 4/28 12pm-7pm: Added button capability to toolbar. Adjusted HTML table visuals. Added right click popups.
 
+Total hours this week: 15
+
+Total hours on project: 25
+
+# Week 4 
+
+5/2 3pm-4pm: node object updates
+
+5/3 5pm-7pm: code cleanup and bug fixes
+
+5/4 3-9: NVPair addition, file organization
+
+5/5 12-6: NVPair bug fixes
+
+5/6 12pm-7pm: cleanup, bug fixes, and delete button addition
+
+Total hours this week: 22
+
+Total hours on project: 47
