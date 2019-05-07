@@ -33,7 +33,7 @@ Total hours on project: 25
 
 5/2 3pm-4pm: node object updates
 
-5/3 5pm-7pm: code cleanup and bug fixes
+5/3 3pm-6pm: meetup for planning, code cleanup and bug fixes
 
 5/4 3-9: NVPair addition, file organization
 
