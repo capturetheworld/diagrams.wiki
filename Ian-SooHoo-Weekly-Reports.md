@@ -1,16 +1,18 @@
 # Week 1
-<br>4/13 9PM-10:PM Read the specs, contacted team members, shared the Github with team members
+<br>4/13 9PM-10PM Read the specs, contacted team members, shared the Github with team members
+<br>4/14 1PM-4PM Studied Javascript, tried to lern the language
 <br>...
 Comments: 
-<br>Total hours this week: 1
-<br>Total hours on project: 1
+<br>Total hours this week: 4
+<br>Total hours on project: 4
 
 # Week 2
 <br>4/22 10PM-11PM: Published the Github page, read through examples, fixed domain issues 
+<br>4/23 1AM-3AM: Studied JS, Canvas, hard objects, read book
 <br>... 
 <br>Comments: 
-<br>Total hours this week: 1 
-<br>Total hours on project: 2
+<br>Total hours this week: 3 
+<br>Total hours on project: 7
 
 # Week 3
 <br>4/25 9-10:PM Read up on HTML tables, JSON
@@ -19,7 +21,7 @@ Comments:
 <br>... 
 <br>Comments: 
 <br>Total hours this week: 5.5 
-<br>Total hours on project: 7.5
+<br>Total hours on project: 12.5
 
 # Week 4
 <br>5/3 3PM - 6:30PM - met with group members, worked on adding nodes, made a lot of fixes, adjustments to the canvas, added a canvas border, helped each other on the project, begin separation of nodes into separate files
@@ -29,6 +31,6 @@ Comments:
 <br>... 
 <br>Comments: 
 <br>Total hours this week: 12.5
-<br>Total hours on project: 20.5
+<br>Total hours on project: 25
 
 
